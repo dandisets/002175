@@ -27,8 +27,8 @@ assetsSummary:
   variableMeasured:
   - ProcessingModule
 citation: 'Wehr, Michael (2026) Ketamine Does Not Rescue Plaque Load Gap Detection
-  in the 5XFAD Mouse Model of Alzheimer’s Disease: Behavior data (Version draft) [Data
-  set]. DANDI Archive. https://dandiarchive.org/dandiset/002175/draft'
+  in the 5XFAD Mouse Model of Alzheimer’s Disease: Behavior data (Version 0.261215.2105)
+  [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.002175/0.261215.2105'
 contributor:
 - email: alexawriight@gmail.com
   name: Wright, Alexa L.
@@ -65,6 +65,7 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2026-12-14T22:35:23.317370+00:00'
+datePublished: '2026-12-15T21:05:23.089216+00:00'
 description: "Gap detection behavior (gap-induced prepulse inhibition of the acoustic
   startle, GPIAS) from 5XFAD and wild-type littermate mice given ketamine (10 mg/kg
   i.p.) or saline, as a single injection (Acute) or daily (Chronic), supporting Wright
@@ -74,6 +75,7 @@ description: "Gap detection behavior (gap-induced prepulse inhibition of the aco
   mice in the published analysis; counts may differ from the paper's Methods due to
   mice excluded for Pde6b genotype. Histology for this study is shared separately
   in DANDI:002037. "
+doi: 10.48324/dandi.002175/0.261215.2105
 ethicsApproval:
 - contactPoint:
     email: iacuc@uoregon.edu
@@ -81,14 +83,26 @@ ethicsApproval:
     url: http://iacuc.uoregon.edu
   identifier: 'IPROTO202400000003 '
   schemaKey: EthicsApproval
-id: DANDI:002175/draft
+id: DANDI:002175/0.261215.2105
 identifier: DANDI:002175
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/002175/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/002175/0.261215.2105/assets.yaml
 name: 'Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model
   of Alzheimer’s Disease: Behavior data'
+publishedBy:
+  endDate: '2026-12-15T21:05:23.089216+00:00'
+  id: urn:uuid:98192025-08db-4534-93a4-6258f187bffe
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-15T21:05:23.089216+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:c5b8a642-8127-4f6c-a30a-970573720bfa
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource:
 - identifier: DANDI:002037
   name: 'Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model
@@ -109,6 +123,6 @@ relatedResource:
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
-url: https://dandiarchive.org/dandiset/002175/draft
-version: draft
+url: https://dandiarchive.org/dandiset/002175/0.261215.2105
+version: 0.261215.2105
 wasGeneratedBy: []
